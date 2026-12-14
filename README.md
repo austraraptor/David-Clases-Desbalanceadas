@@ -1,10 +1,10 @@
-Análisis de técnicas para el tratamiento de clases desbalanceadas
+# Análisis de técnicas para el tratamiento de clases desbalanceadas
 
-Autor: David León Callohuanca Condori
-Curso: Ciencia de Datos I
-Docente: Fred Torres Cruz
-Tema asignado: Clases desbalanceadas
-Año: 2026
+**Autor:** David León Callohuanca Condori  
+**Curso:** Ciencia de Datos I  
+**Docente:** Fred Torres Cruz  
+**Tema asignado:** Clases desbalanceadas  
+**Año:** 2026
 
 ## 1. Descripción del proyecto
 
