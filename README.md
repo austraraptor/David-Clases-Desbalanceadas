@@ -1,9 +1,10 @@
-# Análisis de técnicas para el tratamiento de clases desbalanceadas
+Análisis de técnicas para el tratamiento de clases desbalanceadas
 
-**Autor:** David León Callohuanca Condori  
-**Código:** 230928  
-**Curso:** Aprendizaje Supervisado  
-**Año:** 2026
+Autor: David León Callohuanca Condori
+Curso: Ciencia de Datos I
+Docente: Fred Torres Cruz
+Tema asignado: Clases desbalanceadas
+Año: 2026
 
 ## 1. Descripción del proyecto
 
@@ -149,4 +150,4 @@ Los demás scripts se ejecutan siguiendo su numeración.
 ## 11. Autor
 
 **David León Callohuanca Condori**  
-Proyecto académico de Aprendizaje Supervisado – 2026.
+Proyecto académico de Ciencia de Datos I – 2026.
