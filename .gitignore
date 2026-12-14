@@ -21,3 +21,5 @@ desktop.ini
 # Archivos temporales
 *.log
 *.tmp
+
+.ruff_cache/
